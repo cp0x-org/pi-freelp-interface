@@ -1,5 +1,7 @@
 # FreeLP
 
+Live at [freelp.cp0x.com](https://freelp.cp0x.com/), part of [Permissionless Interfaces by cp0x](https://pi.cp0x.com).
+
 Try it at https://freelp.ekubo.org/ — no install needed.
 
 Manage EVM liquidity positions using only RPC endpoints and your wallet. No application fees, indexers, hosted token APIs, or API keys. Position data and NFT metadata live on-chain.
