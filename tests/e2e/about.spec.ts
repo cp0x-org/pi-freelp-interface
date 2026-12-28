@@ -19,15 +19,20 @@ test("the footer and header credit cp0x without the upstream GitHub link or vers
     await expect(
       header.getByRole("link", { name, exact: true }),
     ).toHaveAttribute("href", "#/positions");
+  for (const name of ["Permissionless", "Tools", "Dashboards"])
+    await expect(
+      header.getByRole("button", { name, exact: true }),
+    ).toHaveAttribute("aria-expanded", "false");
+  await header.getByRole("button", { name: "Explore cp0x" }).click();
   await expect(
-    header.getByRole("link", { name: "cp0x", exact: true }),
-  ).toHaveAttribute("href", "https://cp0x.com/");
+    header.getByRole("link", { name: /^cp0x\b/ }),
+  ).toHaveAttribute("href", "https://cp0x.com");
+  await page.keyboard.press("Escape");
+  await header.getByRole("button", { name: "Permissionless" }).click();
   await expect(
-    header.getByRole("link", {
-      name: "Permissionless Interfaces",
-      exact: true,
-    }),
-  ).toHaveAttribute("href", "https://pi.cp0x.com/");
+    header.getByRole("link", { name: /^All interfaces/ }),
+  ).toHaveAttribute("href", "https://pi.cp0x.com");
+  await page.keyboard.press("Escape");
   await expect(
     page.getByRole("link", { name: "cp0x on GitHub" }),
   ).toHaveAttribute("href", "https://github.com/cp0x-org");
