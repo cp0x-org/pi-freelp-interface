@@ -1,5 +1,6 @@
 import { useCopied } from "./useCopied";
-import { Cp0xFooter, Cp0xHeaderLink, CP0X_URL, PI_URL } from "./Cp0xFooter";
+import { Cp0xFooter, Cp0xHeaderLink, PI_URL } from "./Cp0xFooter";
+import { Cp0xMenus } from "./Cp0xMenu";
 import { AccountControl } from "./AccountControl";
 import { useEffect, useRef, useState } from "react";
 import { useSession } from "./session";
@@ -229,22 +230,7 @@ function MainNavigation({ route }: { route: string }) {
         >
           Networks
         </a>
-        <a
-          className="external-link"
-          href={CP0X_URL}
-          target="_blank"
-          rel="noreferrer"
-        >
-          cp0x
-        </a>
-        <a
-          className="external-link"
-          href={PI_URL}
-          target="_blank"
-          rel="noreferrer"
-        >
-          Permissionless Interfaces
-        </a>
+        <Cp0xMenus />
       </div>
     </nav>
   );

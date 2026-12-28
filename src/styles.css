@@ -811,7 +811,6 @@ header { flex-wrap: wrap; }
 .cp0x-badge:hover { background: #000; }
 .cp0x-badge:focus-visible { outline: 2px solid #2cfffe; outline-offset: 2px; }
 h1 a { text-decoration: none; }
-header nav .external-link { color: #555; }
 /* One-row header: brand, navigation, wallet. Narrow screens fold the
    navigation into a menu button at the end of the row. */
 header { flex-wrap: nowrap; position: relative; gap: 24px; }
